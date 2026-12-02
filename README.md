@@ -69,9 +69,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umashankar0316/umashankar0316/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/umashankar0316/umashankar0316/output/pacman-contribution-graph.svg">
 </picture>
-<!--
-## 🏅 Badges (remove these comment marks after you create a Holopin account)
-<a href="https://holopin.io/@umashankar0316">
-  <img src="https://holopin.me/umashankar0316" width="500" />
-</a>
--->
+
