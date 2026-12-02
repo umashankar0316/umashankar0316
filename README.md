@@ -56,12 +56,18 @@
 - Learning AI engineering (LLMs, LangChain, ML)
 - Working toward AI Full-Stack Engineer roles
 
-## 📊 GitHub Stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=umashankar0316&show_icons=true&theme=tokyonight" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umashankar0316&layout=compact&theme=tokyonight" />
-</p>
-<img src="https://nirzak-streak-stats.vercel.app/?user=umashankar0316&theme=tokyonight" />
+
+
+## 🚀 Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [Health Insurance Response Prediction](https://github.com/umashankar0316/Health-Insurance-Response-Prediction) | ML model that predicts customer response to health insurance offers | Python, scikit-learn, Jupyter |
+| [Football Transfer Analytics](https://github.com/umashankar0316/Football-Transfer-Analytics) | Data analysis of football player transfers | Python, Pandas, Jupyter |
+| [devTinder](https://github.com/umashankar0316/devTinder-web25) | Developer matching web app | React, JavaScript |
+| [Swiggy Platform](https://github.com/umashankar0316/swiggy-platform-) | Food ordering app | React, JavaScript |
+| [Farmlokal Backend](https://github.com/umashankar0316/farmlokalbackend) | Backend API | TypeScript, Node.js |
+| [Netflix React](https://github.com/umashankar0316/Netflix-react) | Netflix UI clone | React, JavaScript |
 
 
 ## 🎮 Contribution Pac-Man
