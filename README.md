@@ -100,6 +100,22 @@
 
 ---
 
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/uma-shankar-yadav-8433782aa/">
+    <img src="https://img.shields.io/badge/LinkedIn-Uma%20Shankar%20Yadav-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:umashankar.12b2.51@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-umashankar.12b2.51@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center"><i>Open to collaborations, internships and AI Full-Stack roles. Let's connect! 🤝</i></p>
+
+---
+
+
 ## 🎮 Contribution Pac-Man
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umashankar0316/umashankar0316/output/pacman-contribution-graph-dark.svg">
